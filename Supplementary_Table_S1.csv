@@ -1,0 +1,5 @@
+stratum,method,proteins,contrasts,covered_at_preset,preset_width_log2,MAE_log2,covered_width_2.131,covered_width_3.028
+yeast,raw_difference,3046,16463,15656,2.130835,0.339666,15656,16086
+yeast,elastic_net,3046,16463,15268,3.027875,0.515301,14320,15268
+spike,raw_difference,6,36,12,2.130835,2.187225,12,15
+spike,elastic_net,6,36,18,3.027875,2.217475,11,18
